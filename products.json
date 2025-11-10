@@ -1,0 +1,14 @@
+[
+    {
+        "product_name": "Product A",
+        "product_description": "Description for Product A"
+    },
+    {
+        "product_name": "Product B",
+        "product_description": "Description for Product B"
+    },
+    {
+        "product_name": "Product C",
+        "product_description": "Description for Product C"
+    }
+]
