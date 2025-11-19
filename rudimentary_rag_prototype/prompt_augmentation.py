@@ -79,7 +79,7 @@ def build_augmented_prompt(user_prompt: str, matches: List[Dict[str, str]]) -> s
     context_block = "\n".join(context_lines)
     # Compose the final instruction string that wraps context plus the customer prompt.
     return (
-        "You are the virtual assistant for Contoso Enterprises. Use only the context below to answer "
+        "You are the virtual assistant for American Express. Use only the context below to answer "
         "the customer's question as it relates to the referenced products.\n\n"
         f"Product context:\n{context_block}\n\n"
         f"Customer prompt: {user_prompt}\n\n"
