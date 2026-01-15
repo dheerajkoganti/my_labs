@@ -1,0 +1,23 @@
+Project Learnings
+
+1. Python Virtual Environments:
+
+Creating and Using Virtual Environments
+The most common tool for this is venv, which comes built into Python. Here's how you'd use it:
+python# Create a new virtual environment named 'venv' in your project folder
+python -m venv venv
+
+# Activate it (on Windows)
+venv\Scripts\activate
+
+# Activate it (on Mac/Linux)
+source venv/bin/activate
+
+# Now install packages - they go into this environment only
+pip install pandas numpy
+
+# When you're done working, deactivate it
+deactivate
+Once activated, you'll typically see the environment name in parentheses at the start of your terminal prompt, like (venv) $, reminding you that you're working within that isolated space.
+The Practical Benefits
+Beyond preventing version conflicts, virtual environments make your projects portable and reproducible. You can generate a requirements file that lists all the packages in your environment with pip freeze > requirements.txt. Then someone else (or you on a different computer) can recreate the exact same environment with pip install -r requirements.txt. This is crucial for collaboration and for deploying applications, since you know exactly what dependencies your code needs to run.
